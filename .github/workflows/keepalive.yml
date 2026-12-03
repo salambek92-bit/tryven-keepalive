@@ -1,9 +1,10 @@
 name: Hold Tryven våken
 
 # Pinger helsesjekken så Render-tjenesten ikke sovner. Ingen hemmeligheter, bare en offentlig URL.
+# Minuttene er forskjøvet (ikke */10) fordi GitHub ofte hopper over cron-jobber i de travleste slottene.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
 
 permissions: {}
