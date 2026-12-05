@@ -1,10 +1,10 @@
 # tryven-keepalive
 
-Pinger https://tryven.onrender.com/api/health omtrent hvert 10. minutt, så gratisplanen på Render ikke sovner.
-Offentlig repo = gratis Actions-minutter. Inneholder ingen kode eller hemmeligheter.
+Offentlig repo = gratis, ubegrenset med Actions-minutter. Inneholder ingen kode eller hemmeligheter.
 
-GitHub hopper ofte over planlagte kjøringer i stille repoer, og skrur dem av etter 60 dager uten aktivitet.
-Derfor ligger den samme jobben også i tryven-repoet (`.github/workflows/keepalive.yml`), som er i aktiv bruk.
-Denne cron-jobben er likevel beholdt som ekstra ping.
+- **Tryven:** pinger https://tryven.onrender.com/api/health (`.github/workflows/keepalive.yml`). Samme jobb ligger også i tryven-repoet, som er i aktiv bruk.
+- **Favora:** pinger https://favora-app.onrender.com/api/ping (`.github/workflows/favora-keepwarm.yml`)
 
-Tidsplan: minutt 3, 13, 23, 33, 43 og 53 hver time. Start manuelt under Actions om den har sovnet.
+Planlagt omtrent hvert 10. minutt, så gratisplanen på Render ikke sovner. Tidsplanene er forskjøvet (Tryven: minutt 3, 13, 23, 33, 43, 53; Favora: 7, 17, 27, 37, 47, 57).
+
+GitHub hopper ofte over planlagte kjøringer i stille repoer, og skrur dem av etter 60 dager uten aktivitet. Start manuelt under Actions om den har sovnet. For mer pålitelig vekking: cron-job.org eller UptimeRobot.
